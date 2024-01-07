@@ -11,7 +11,7 @@ The following prerequisites are required for IoTDataKit to function properly:
 ### DLL Installation
 1. Download the latest [**IoTDataKit.dll**](https://github.com/mattszymanko/IoTDataKit/releases).
 2. Place the `IoTDataKit.dll` file in your project's directory or in a directory included in your project's search path.
-> [!TIP]  
+> [!IMPORTANT]  
 > Ensure that the `include` folder, containing `IoTData.h` and `IoTDataException.h`, is in your project's include path.
 
 
