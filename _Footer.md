@@ -1,2 +1,2 @@
-> [!NOTE]\
-> Our documentation is currently incomplete and undergoing active development.
+# ![information dot](https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Info_icon-72a7cf.svg/14px-Info_icon-72a7cf.svg.png) Notice
+Our documentation is currently incomplete and undergoing active development. 
